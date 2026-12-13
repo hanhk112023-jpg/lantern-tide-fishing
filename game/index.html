@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Tide — The Dusk Fisher</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="hud">
+    <div id="topbar">
+      <span id="title">🏮 Lantern Tide</span>
+      <span id="coins">🪙 0</span>
+      <span id="catches">🐟 0 caught</span>
+      <span id="clock">🌅 Dawn</span>
+      <span id="spot">Willow Pond</span>
+      <button id="btn-log" type="button">📖 Log (L)</button>
+      <button id="btn-shop" type="button">🛒 Shop (B)</button>
+      <button id="btn-sound" type="button">🔊</button>
+    </div>
+    <div id="hint">Hold <b>Space</b> or mouse to charge your cast — release to throw the line.</div>
+  </div>
+  <div id="panel" hidden></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

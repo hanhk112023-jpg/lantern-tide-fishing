@@ -1,0 +1,61 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #10182e;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #f4ead5;
+  overflow: hidden;
+}
+#wrap { position: relative; width: 1280px; height: 800px; margin: 0 auto; }
+#game { display: block; width: 1280px; height: 800px; cursor: crosshair; }
+#hud { position: absolute; inset: 0; pointer-events: none; }
+#topbar {
+  position: absolute; top: 0; left: 0; right: 0;
+  display: flex; gap: 14px; align-items: center;
+  padding: 10px 16px;
+  background: linear-gradient(180deg, rgba(10,16,38,.78), rgba(10,16,38,0));
+  font-size: 17px; font-weight: 600;
+  text-shadow: 0 1px 3px rgba(0,0,0,.7);
+}
+#title { font-size: 21px; letter-spacing: .4px; color: #ffd98a; }
+#coins { color: #ffd98a; }
+#spot { margin-left: auto; color: #bfe3ff; }
+#topbar button {
+  pointer-events: auto; cursor: pointer;
+  background: rgba(28,42,78,.9); color: #f4ead5;
+  border: 1px solid rgba(255,217,138,.55); border-radius: 9px;
+  padding: 6px 12px; font-size: 15px; font-weight: 600;
+}
+#topbar button:hover { background: rgba(52,76,128,.95); }
+#hint {
+  position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%);
+  background: rgba(10,16,38,.72); border: 1px solid rgba(255,217,138,.35);
+  border-radius: 999px; padding: 8px 20px; font-size: 16px; white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(0,0,0,.8);
+}
+#panel {
+  position: absolute; top: 64px; right: 18px; width: 430px; max-height: 700px;
+  overflow-y: auto; pointer-events: auto;
+  background: rgba(14,22,46,.96); border: 1px solid rgba(255,217,138,.5);
+  border-radius: 16px; padding: 18px 20px;
+  box-shadow: 0 18px 50px rgba(0,0,0,.55);
+}
+#panel h2 { color: #ffd98a; font-size: 22px; margin-bottom: 6px; }
+#panel h3 { color: #bfe3ff; font-size: 16px; margin: 14px 0 6px; }
+#panel p { font-size: 14px; line-height: 1.45; color: #d8e2f2; }
+#panel .row {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  padding: 8px 0; border-bottom: 1px dashed rgba(255,255,255,.14); font-size: 15px;
+}
+#panel .row .meta { color: #9fb4d8; font-size: 13px; }
+#panel .buy {
+  cursor: pointer; background: #b97a1e; color: #fff8e7; border: 0;
+  border-radius: 8px; padding: 6px 12px; font-weight: 700; font-size: 14px;
+}
+#panel .buy:disabled { background: #44506e; color: #93a3c0; cursor: default; }
+#panel .close {
+  float: right; cursor: pointer; background: none; border: 0;
+  color: #ffd98a; font-size: 20px; font-weight: 700;
+}
+.fish-emoji { font-size: 20px; margin-right: 6px; }
+.rarity-common { color: #cfe3c0; } .rarity-uncommon { color: #8fd8ff; }
+.rarity-rare { color: #d3a6ff; } .rarity-legend { color: #ffd98a; }
